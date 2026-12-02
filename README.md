@@ -19,6 +19,7 @@ Dans le dossier `Supports/`, un sous-dossier par séance. Il est à part de `Mon
 
 | Séance | Contenu |
 |---|---|
+| [27/10/2026 · Comment l'IA peut nous simplifier la vie](<Supports/2026-10-27 - Comment l'IA peut nous simplifier la vie>) | Fiche de la séance (les trois piliers, les limites de l'IA), évaluation du cours 1 |
 | [02/12/2026 · Prompt, skills et système IA](<Supports/2026-12-02 - Prompt, skills et système IA>) | Guide « Le système IA (ARMS) », guide « Les skills » (PDF à lire, HTML avec boutons « Copier » pour les prompts), questionnaire de fin de séance |
 
 Les mêmes PDF sont aussi déposés sur Dendreo. Les pages HTML s'ouvrent dans votre navigateur une fois le dossier téléchargé.
