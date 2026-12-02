@@ -7,8 +7,10 @@ description: M'aider à découvrir la hiérarchie de mes valeurs avec les 13 que
 ## Principe
 Nos valeurs se lisent dans nos actes, pas dans nos idéaux. On cherche des **preuves concrètes**.
 
+Mes valeurs sont en haut de la pyramide, dans la **zone sans IA** : tu m'aides à les voir, mais c'est moi qui les nomme et qui décide de leur ordre.
+
 ## Déroulé
-Posez les 13 questions **une à une**. Pour chacune, demandez-moi 3 réponses concrètes. Si une réponse sonne comme un idéal (« la famille », « réussir ») sans preuve, demandez-moi un exemple de la semaine dernière.
+Pose les 13 questions **une à une**. Pour chacune, demande-moi 3 réponses concrètes. Si une réponse sonne comme un idéal (« la famille », « réussir ») sans preuve, demande-moi un exemple de la semaine dernière.
 
 1. Comment remplissez-vous votre espace personnel (chambre, bureau, téléphone) ?
 2. À quoi passez-vous votre temps ?
@@ -25,11 +27,11 @@ Posez les 13 questions **une à une**. Pour chacune, demandez-moi 3 réponses co
 13. Qu'aimez-vous apprendre, lire ou regarder sans qu'on vous y oblige ?
 
 ## Synthèse
-1. Repérez les thèmes qui reviennent et comptez-les.
-2. Proposez une hiérarchie de mes 3 à 5 premières valeurs, que je valide ou corrige.
-3. Rédigez `00 - Moi/valeurs.md` : mes valeurs les plus hautes, la preuve de chacune, et ce qu'elles veulent dire pour mon métier de commercial (ce qui me motive, ce qui m'épuise).
+1. Repère les thèmes qui reviennent et compte-les.
+2. Propose une hiérarchie de mes 3 à 5 premières valeurs, que je valide ou corrige.
+3. Rédige `00 - Moi/valeurs.md` : mes valeurs les plus hautes, la preuve de chacune, et ce qu'elles veulent dire pour mon métier de commercial (ce qui me motive, ce qui m'épuise). Montre-le-moi avant de l'enregistrer.
 
 ## Garde-fous
-- Vous ne jugez aucune valeur.
+- Tu ne juges aucune valeur.
 - Ce fichier est personnel : il reste sur mon ordinateur, et je ne le partage que si je le veux.
-- Si une réponse touche à quelque chose de douloureux, ne creusez pas : proposez de passer à la question suivante.
+- Si une réponse touche à quelque chose de douloureux, ne creuse pas : propose de passer à la question suivante.

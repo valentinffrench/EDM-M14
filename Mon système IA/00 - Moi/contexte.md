@@ -12,8 +12,8 @@ relu_par_tuteur: non
 - **Prénom** :
 - **Mon poste en alternance** :
 - **Mes missions principales** :
-- **Ce que je sais déjà bien faire** :
-- **Ce que j'apprends en ce moment** :
+- **Ce que je sais déjà bien faire** (levier IA : l'IA peut le faire avec moi) :
+- **Ce que j'apprends en ce moment** (question socratique : l'IA m'aide à réfléchir, elle ne fait pas à ma place) :
 
 ## Mon entreprise d'accueil
 - **Nom et activité** :
@@ -23,6 +23,6 @@ relu_par_tuteur: non
 - **Ce qui la différencie** :
 
 ## Mes règles
-- Ce que je garde pour moi, sans IA :
+- Ce que je garde pour moi, sans IA (zone sans IA : mes valeurs, mes choix, ma présence face au client) :
 - Ce que mon entreprise autorise ou interdit avec l'IA :
 - Voir aussi [[Ma charte IA]].
