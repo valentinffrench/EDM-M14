@@ -19,9 +19,9 @@ Dans le dossier `Supports/`, un sous-dossier par séance. Il est à part de `Mon
 
 | Séance | Contenu |
 |---|---|
-| [02/12/2026 · Prompt, skills et système IA](<Supports/2026-12-02 - Prompt, skills et système IA>) | Questionnaire de fin de séance |
+| [02/12/2026 · Prompt, skills et système IA](<Supports/2026-12-02 - Prompt, skills et système IA>) | Guide « Le système IA (ARMS) », guide « Les skills » (PDF à lire, HTML avec boutons « Copier » pour les prompts), questionnaire de fin de séance |
 
-Les guides de chaque séance (PDF) sont sur Dendreo.
+Les mêmes PDF sont aussi déposés sur Dendreo. Les pages HTML s'ouvrent dans votre navigateur une fois le dossier téléchargé.
 
 ## Récupérer le dossier
 - **Sans Git** : bouton vert **Code** > **Download ZIP**, puis décompressez.
