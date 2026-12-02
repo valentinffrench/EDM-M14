@@ -14,6 +14,15 @@ Le second cerveau des apprenants du module 14 (École des Métiers GBH) : un dos
 | `demandes-clients` | prépare une réponse aux demandes et réclamations de clients B2B |
 | `etude-de-marche` | mène une étude de marché sourcée, en trois temps |
 
+## Les supports de cours
+Dans le dossier `Supports/`, un sous-dossier par séance. Il est à part de `Mon système IA` : votre second cerveau reste à vous.
+
+| Séance | Contenu |
+|---|---|
+| [02/12/2026 · Prompt, skills et système IA](<Supports/2026-12-02 - Prompt, skills et système IA>) | Questionnaire de fin de séance |
+
+Les guides de chaque séance (PDF) sont sur Dendreo.
+
 ## Récupérer le dossier
 - **Sans Git** : bouton vert **Code** > **Download ZIP**, puis décompressez.
 - **Avec Git** : `git clone https://github.com/valentinffrench/EDM-M14.git`
